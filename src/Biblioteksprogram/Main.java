@@ -26,6 +26,8 @@ public class Main {
             System.out.println("4. Hämta bokens titel och status");
             System.out.println("5. Avsluta");
             System.out.print("Välj: ");
+
+            System.out.println("Hello Maheshwari Sundale");
             String choice = scanner.nextLine();
 
             switch (choice) {
